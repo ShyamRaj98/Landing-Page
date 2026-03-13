@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors */
+  --color-primary: #002266;
+  --color-primary-foreground: #08142c;
+
+  --color-secondary: #f97316;
+  --color-secondary-foreground: #ffffff;
+
+  --color-accent: #22c55e;
+  --color-accent-foreground: #ffffff;
+
+  /* Background system */
+  --color-background: #ffffff;
+  --color-foreground: #0f172a;
+
+  /* Card system */
+  --color-card: #ffffff;
+  --color-card-foreground: #0f172a;
+
+  /* Muted */
+  --color-muted: #f1f5f9;
+  --color-muted-foreground: #64748b;
+
+  /* Border / input */
+  --color-border: #e2e8f0;
+  --color-input: #e2e8f0;
+
+  /* Error / destructive */
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+
+  /* Radius */
+  --radius-lg: 12px;
+}
